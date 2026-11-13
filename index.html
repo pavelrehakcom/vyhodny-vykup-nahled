@@ -80,6 +80,8 @@ p{margin:0 0 1em}
 .head .in{position:relative}
 .burger{display:none}
 @media (max-width:1320px){.tel{display:none}}
+.menu a{white-space:nowrap}
+@media (min-width:961px) and (max-width:1199px){.menu{gap:2px}.menu a{padding:10px 9px;font-size:13px;letter-spacing:.6px}.menu.nl{padding-right:26px}.menu.nr{padding-left:26px}}
 @media (max-width:960px){
   .head .in{grid-template-columns:auto 1fr auto;height:66px;padding:0 18px}
   .brand{align-items:flex-start;grid-column:1}.brand .wm{font-size:22px}.brand .dom{font-size:9px;letter-spacing:2.1px}
@@ -93,19 +95,13 @@ p{margin:0 0 1em}
 @media (min-width:961px){.mnav{display:none}}
 
 /* hero: fotka přes celou šířku, bílý text se stínem, tmavá pilulka; formulář jako karta vpravo */
-.hero{position:relative;background:var(--ink) url(img/brno-lesna.jpg) 50% 38%/cover no-repeat;color:#fff}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,33,47,.86) 0%,rgba(24,33,47,.66) 45%,rgba(24,33,47,.25) 100%)}
+.hero{position:relative;background:var(--ink) url(img/hero-maklerka.jpg) 62% 30%/cover no-repeat;color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,33,47,.88) 0%,rgba(24,33,47,.7) 30%,rgba(24,33,47,.05) 52%,rgba(24,33,47,.2) 100%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr 470px;gap:60px;align-items:start;padding-top:70px;padding-bottom:70px}
 .hero .txt{padding:40px 0 30px}
 .hero h1{color:#fff;font-size:clamp(36px,3.6vw,48px);line-height:1.14;text-shadow:0 0 10px rgba(0,0,0,.65);margin:0 0 18px}
 .hero .sub{font:700 clamp(20px,1.9vw,26px)/1.3 var(--f);color:#fff;text-shadow:0 0 10px rgba(0,0,0,.65);max-width:520px;margin-bottom:30px}
 .hero .sub2{font-size:18px;color:#E3E7EF;max-width:500px;margin-bottom:34px;text-shadow:0 0 8px rgba(0,0,0,.6)}
-.hero .cr{position:absolute;left:var(--gut);bottom:14px;font-size:12px;color:#D5DAE4;text-shadow:0 0 6px rgba(0,0,0,.8)}
-.hero .cr a{color:#fff}
-.hero .wrap>.cr{left:auto}
-.hero-cr{position:absolute;left:20px;bottom:12px;font-size:12px;color:#D5DAE4;text-shadow:0 0 6px rgba(0,0,0,.8);z-index:1}
-.hero-cr a{color:#fff}
-@media (max-width:1020px){.hero-cr{position:relative;left:auto;bottom:auto;display:block;padding:0 18px 14px}}
 
 .card-f{position:relative;z-index:2;background:#fff;color:var(--text);border-radius:5px;box-shadow:var(--shadow);padding:34px 34px 28px}
 .card-f h2{font-size:26px;margin-bottom:6px}
@@ -138,7 +134,7 @@ p{margin:0 0 1em}
 .thx h2{font-size:30px;margin:0 0 10px}
 .thx .sum{margin:18px 0;padding:14px 18px;background:var(--mist);border-radius:5px;font-size:15px}
 .thx .sum div{display:flex;gap:12px;padding:3px 0}
-.thx .sum span{color:var(--ink-3);min-width:96px}
+.thx .sum span{color:var(--ink-3);min-width:132px}
 .linkbtn{background:none;border:0;padding:0;color:var(--coral-d);font:500 15px var(--f);text-decoration:underline;cursor:pointer}
 
 @media (max-width:1020px){
@@ -171,18 +167,17 @@ p{margin:0 0 1em}
 @media (max-width:860px){.facts ul{grid-template-columns:1fr 1fr;gap:34px 20px}}
 @media (max-width:600px){.facts{padding:56px 0}}
 
-/* karty služeb na tmavém pozadí (rozházené jako u pavelrehak.com) */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px auto 0;max-width:1000px;align-items:start}
+/* karty služeb na tmavém pozadí – stejná výška */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:56px auto 0;max-width:1000px;align-items:stretch}
 .card{background:#fff;border:1px solid var(--rule);border-radius:5px;padding:48px 26px 40px;text-align:center;color:var(--ink-2);transition:border-color .2s}
 .card:hover{border-color:var(--coral)}
-.card:nth-child(2){margin-top:30px}
 .card .ic{width:78px;height:78px;margin:0 auto 22px}
 .card h3{font:600 25px/1.15 var(--f);letter-spacing:.5px;color:var(--ink);margin-bottom:12px}
 .card p{font-size:15.5px;line-height:1.65;margin-bottom:0}
 .card .kn{margin-top:14px;font-weight:600;color:var(--coral-d)}
 .dark .center-cta{margin-top:50px;text-align:center}
 .alsobuy{margin:22px auto 0;text-align:center;color:var(--on-dark);font-size:15.5px;max-width:640px}
-@media (max-width:860px){.cards{grid-template-columns:1fr;max-width:460px}.card:nth-child(2){margin-top:0}}
+@media (max-width:860px){.cards{grid-template-columns:1fr;max-width:460px}}
 
 /* postup: světlé pozadí, karty s měkkým stínem */
 .steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:22px;counter-reset:st}
@@ -232,8 +227,6 @@ p{margin:0 0 1em}
 .contact{display:grid;grid-template-columns:5fr 6fr;gap:60px;align-items:center}
 .contact .ph{border-radius:0;overflow:hidden;position:relative}
 .contact .ph img{width:100%;height:520px;object-fit:cover}
-.contact .ph span{position:absolute;left:12px;bottom:10px;font-size:12px;color:#D5DAE4;text-shadow:0 0 6px rgba(0,0,0,.9)}
-.contact .ph span a{color:#fff}
 .contact p{color:var(--on-dark);font-size:17px}
 .contact .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
 .contact .pill-line{color:#fff;box-shadow:inset 0 0 0 2px #fff}
@@ -255,8 +248,6 @@ p{margin:0 0 1em}
 .foot li{margin-bottom:7px}
 .foot .cols a{color:var(--text);text-decoration:none}
 .foot .cols a:hover{color:var(--coral-d);text-decoration:underline}
-.foot .credits{font-size:13px;color:var(--ink-3);margin-top:16px}
-.foot .credits a{color:var(--ink-3);text-decoration:underline}
 .foot .bottom{margin-top:40px;text-align:center;font-size:13px;color:var(--ink-3)}
 .foot .bottom a{color:var(--ink-3)}
 @media (max-width:860px){.foot .cols{grid-template-columns:1fr;gap:30px}}
@@ -278,6 +269,40 @@ dialog button{margin-top:8px}
   #pripravit,#pripravit *{visibility:visible}
   #pripravit{position:absolute;left:0;top:0;width:100%;background:#fff;padding:20px 0}
   .printbtn{display:none}
+}
+/* hero: makléřka mezi textem a formulářem.
+   Obrázek 1280x720, obličej ~53–64 % šířky, hlava s vlasy 50–67 %, 9–42 % výšky.
+   Fotka má pevnou velikost 1316x740 px; posun d=(T-F)/2-0.085*1316 dá střed obličeje do středu mezery mezi textem (T) a formulářem (F). */
+@media (min-width:1021px){
+  .hero{--T:465px;--F:420px;background:var(--ink) url(img/hero-maklerka.jpg) no-repeat;background-size:1316px 740px;background-position:calc(50% + (var(--T) - var(--F))/2 - 112px) 0}
+  .hero::before{background:
+    linear-gradient(180deg,rgba(24,33,47,0) 78%,rgba(24,33,47,.55) 100%),
+    linear-gradient(90deg,var(--ink) calc((50% + (var(--T) - var(--F))/2) - 770px),rgba(24,33,47,.9) calc((50% + (var(--T) - var(--F))/2) - 640px),rgba(24,33,47,.82) calc((50% + (var(--T) - var(--F))/2) - 330px),rgba(24,33,47,.5) calc((50% + (var(--T) - var(--F))/2) - 210px),rgba(24,33,47,0) calc((50% + (var(--T) - var(--F))/2) - 135px),rgba(24,33,47,0) calc((50% + (var(--T) - var(--F))/2) + 130px),rgba(24,33,47,.45) calc((50% + (var(--T) - var(--F))/2) + 230px),rgba(24,33,47,.85) calc((50% + (var(--T) - var(--F))/2) + 420px),var(--ink) calc((50% + (var(--T) - var(--F))/2) + 530px))}
+  .hero .wrap{grid-template-columns:var(--T) 1fr var(--F);gap:0;padding-top:64px;padding-bottom:64px;min-height:740px}
+  .hero .wrap>.txt{grid-column:1;padding:46px 0 0}
+  .hero .wrap>.card-f{grid-column:3}
+  .hero h1{font-size:42px}
+  .hero .sub{font-size:23px}
+  .hero .sub2{font-size:17px}
+}
+@media (min-width:1021px) and (max-width:1199px){
+  .hero{--T:420px;--F:380px}
+  .hero h1{font-size:37px}
+  .hero .sub{font-size:21px}
+  .card-f{padding:28px 26px 24px}
+  .seg{gap:6px}.seg span{font-size:13.5px}
+}
+@media (min-width:1021px) and (max-width:1099px){.hero{--T:395px;--F:370px}.hero h1{font-size:34px}.hero .sub{font-size:20px}}
+/* tablet a mobil: fotka nahoře, obličej nad textem */
+@media (max-width:1020px){
+  .hero{background:var(--ink) url(img/hero-maklerka.jpg) no-repeat;background-size:auto 560px;background-position:calc(50% - 0.085*996px) 0}
+  .hero::before{background:linear-gradient(180deg,rgba(24,33,47,0) 0,rgba(24,33,47,.1) 230px,rgba(24,33,47,.78) 330px,var(--ink) 560px,var(--ink) 100%)}
+  .hero .wrap{padding-top:300px}
+}
+@media (max-width:600px){
+  .hero{background-size:auto 440px;background-position:calc(50% - 0.085*782px) 0}
+  .hero::before{background:linear-gradient(180deg,rgba(24,33,47,0) 0,rgba(24,33,47,.05) 170px,rgba(24,33,47,.8) 250px,var(--ink) 420px,var(--ink) 100%)}
+  .hero .wrap{padding-top:212px}
 }
 </style>
 </head>
@@ -345,9 +370,9 @@ dialog button{margin-top:8px}
           </div>
           <div class="two">
             <div class="f g" id="g-jm">
-              <label class="l" for="jm">Jméno</label>
+              <label class="l" for="jm">Jméno a příjmení</label>
               <input type="text" id="jm" name="jm" autocomplete="name">
-              <div class="e">Jak vás máme oslovit?</div>
+              <div class="e">Vyplňte jméno a příjmení.</div>
             </div>
             <div class="f g" id="g-tel">
               <label class="l" for="tel">Telefon</label>
@@ -374,7 +399,6 @@ dialog button{margin-top:8px}
       <!-- BACKEND: tady se v ostré verzi napojí odeslání (vlastní endpoint / CRM). Prototyp nic neposílá. -->
     </div>
   </div>
-  <span class="hero-cr">Divišova čtvrť a Lesná · foto Kirk, <a href="https://commons.wikimedia.org/wiki/File:Brno-Lesna_-_Divisova_ctvrt_od_jihu_z_zeleznicniho_mostu.jpg" rel="noopener">Wikimedia Commons</a>, CC BY-SA 3.0</span>
 </section>
 
 <section class="facts" aria-label="Základní podmínky">
@@ -493,8 +517,7 @@ dialog button{margin-top:8px}
   <div class="wrap">
     <div class="contact">
       <div class="ph">
-        <img src="img/brno-zabovresky-byty.jpg" alt="Činžovní domy v Žabovřeskách" width="1600" height="1080">
-        <span>Foto: Michal Klajban, <a href="https://commons.wikimedia.org/wiki/File:Brno,_%C5%BDabov%C5%99esky,_Malobytov%C3%A9_domy_dru%C5%BEstev_Stavog_a_Blahobyt.JPG" rel="noopener">Commons</a>, CC BY-SA 3.0</span>
+        <img src="img/maklerka-konzultace.jpg" alt="Konzultace výkupu bytu u majitelů doma" width="1280" height="960">
       </div>
       <div>
         <span class="eb">Kontakt</span>
@@ -502,7 +525,7 @@ dialog button{margin-top:8px}
         <p style="margin-top:16px">Zavolejte. Za deset minut budete vědět, jestli má výkup ve vašem případě smysl. Na prohlídku přijedeme za vámi, kamkoli v Brně a okolí.</p>
         <div class="btns">
           <a class="pill pill-coral" href="tel:+420000000000">Zavolat +420 000 000 000</a>
-          <a class="pill pill-line" href="#poptavka">Napsat poptávku</a>
+          <a class="pill pill-line" href="#poptavka">Poslat poptávku</a>
         </div>
       </div>
     </div>
@@ -521,7 +544,6 @@ dialog button{margin-top:8px}
       <div>
         <h4>Výhodný výkup</h4>
         <p>Výkup bytů, domů a pozemků v Brně a okolí. Zavoláme, přijedeme na prohlídku a řekneme cenu.</p>
-        <p class="credits">Fotografie: Kirk (Lesná), Michal Klajban (Žabovřesky); Wikimedia Commons, licence <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.cs" rel="noopener">CC BY-SA 3.0</a>.</p>
       </div>
       <div>
         <h4>Menu</h4>
@@ -564,7 +586,7 @@ dialog button{margin-top:8px}
     if(r.indexOf(true)>-1){var b=f.querySelector('.bad input');b&&b.focus();return}
     // BACKEND: v ostré verzi zde odeslat data. Prototyp nic neodesílá (žádný fetch/XHR).
     var s=document.getElementById('sum');s.innerHTML='';
-    [['Nemovitost',typ()],['Kde',f.kde.value.trim()],['Jméno',f.jm.value.trim()],['Telefon',f.tel.value.trim()]].forEach(function(x){
+    [['Nemovitost',typ()],['Kde',f.kde.value.trim()],['Jméno a příjmení',f.jm.value.trim()],['Telefon',f.tel.value.trim()]].forEach(function(x){
       var d=document.createElement('div'),a=document.createElement('span'),b=document.createElement('b');a.textContent=x[0];b.textContent=x[1];d.appendChild(a);d.appendChild(b);s.appendChild(d)});
     document.getElementById('formwrap').hidden=true;var t=document.getElementById('thx');t.hidden=false;t.focus();
   });
